@@ -1,0 +1,109 @@
+/* Neo-brutalism v2 — palet hangat, stiker, sudut membulat */
+:root{
+  --paper:#EBE4D8; --cream:#F7F2E8; --white:#FFFFFF; --ink:#17130F;
+  --sun:#F7C93E; --blue:#7C8CE8; --mint:#8FE3B8; --coral:#F26B8A;
+  --pink:#E873BC; --teal:#1F7F72; --lilac:#BBA8F7;
+  --rule:3px solid var(--ink); --shadow:6px 6px 0 var(--ink); --small-shadow:4px 4px 0 var(--ink);
+  --r:20px;
+}
+body{background:var(--paper);padding-bottom:104px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero,.gallery-section{background-color:var(--paper);background-image:radial-gradient(#17130F22 1.1px,transparent 1.2px);background-size:18px 18px}
+
+/* rounded + sticker feel */
+.site-header{background:var(--paper)}
+.button,.header-contact,.menu-toggle,.filter-bar button,.map-toggle,.map-actions a,.close-btn,.sheet-arrows button{border-radius:999px}
+.issue,.section-index,.tag,.page-number,.experience-tags span,.skill-pills span,.language-row span,.hero-status,.product-logo,.principle-number,.education-count,.achievement-icon,.experience-year,.skill-heading>span{border-radius:999px}
+.story-photo,.gallery-card,.principle-card,.product-card,.skill-group,.achievement-item,.hadith-card,.business-feature,.business-brand-panel,.business-detail-panel,.business-proof,.aside-quote,.education-item,.experience-item,.contact-row,.contact-location,.appreciation-card,.faith-principle,.language-row>div,.aside-caption,dialog,.sheet-stage,.business-logo{border-radius:var(--r)}
+.story-photo,.gallery-card,.business-feature,.appreciation-card,dialog{overflow:hidden}
+.principle-card:nth-child(1){background:var(--sun)}.principle-card:nth-child(2){background:var(--pink)}.principle-card:nth-child(3){background:var(--mint)}
+.business-section{background:var(--teal);color:var(--paper)}
+.business-section .section-heading h2,.business-section .section-aside{color:var(--paper)}
+.business-section .business-feature,.business-section .business-feature *{color:var(--ink)}
+.business-section .business-footnote{color:var(--paper)}
+.faith-section,.education-section{background:var(--cream)}
+.appreciation-section{background:var(--pink)}
+.contact-section{background:var(--sun)}
+.achievements-section{background:var(--lilac)}
+.ticker{background:var(--sun)}
+.education-item.current{background:var(--mint)}
+.experience-year{background:var(--lilac)}
+.site-footer{border-top:var(--rule)}
+.tag{background:var(--lilac)}
+
+/* hero */
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,72px);align-items:center}
+.hero-visual{position:relative;min-height:0;height:auto;aspect-ratio:auto;display:grid;place-items:center;padding:34px 20px 54px}
+.portrait{position:relative;display:block;width:min(100%,400px);border:var(--rule);border-radius:36px 36px 36px 120px;background:var(--sun);box-shadow:10px 10px 0 var(--ink);overflow:hidden;text-decoration:none;transform:rotate(1.5deg);transition:transform .2s}
+.portrait:hover{transform:rotate(0) translate(-2px,-2px)}
+.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top center;margin:0}
+.portrait-zoom{position:absolute;right:14px;bottom:14px;background:var(--white);border:2.5px solid var(--ink);border-radius:999px;padding:5px 12px;font:700 .72rem var(--mono);box-shadow:3px 3px 0 var(--ink)}
+.name-sticker{position:absolute;top:2px;right:2px;background:var(--blue);border:3px solid var(--ink);border-radius:999px;padding:6px 22px;font:900 1.35rem var(--display);box-shadow:4px 4px 0 var(--ink);transform:rotate(4deg)}
+.role-pill{position:absolute;left:0;bottom:14px;display:flex;align-items:center;gap:8px;background:var(--white);border:3px solid var(--ink);border-radius:999px;padding:8px 16px;font:700 .82rem var(--head);box-shadow:4px 4px 0 var(--ink);transform:rotate(-3deg)}
+.sticker{position:absolute;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.st-circle{width:74px;height:74px;border-radius:50%;background:var(--pink);left:-4px;top:30px}
+.st-half{width:84px;height:42px;border-radius:84px 84px 0 0;background:var(--teal);right:-6px;bottom:96px;transform:rotate(90deg)}
+.st-tri{width:0;height:0;border:0;box-shadow:none;border-left:22px solid transparent;border-right:22px solid transparent;border-bottom:40px solid var(--ink);left:8%;bottom:6px;transform:rotate(-20deg)}
+.st-star{width:54px;height:54px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-size:1.7rem;right:-2px;top:34%}
+h1 em::before{background:var(--sun)}
+.hero-meta>div{background:var(--cream);border:var(--rule);border-radius:16px;padding:12px 14px;box-shadow:var(--small-shadow)}
+.hero-meta>div.hero-status{background:var(--mint)}
+
+/* bottom dock */
+.bottom-dock{position:fixed;z-index:11;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:4px;width:min(560px,calc(100% - 20px));padding:7px;background:var(--cream);border:var(--rule);border-radius:26px;box-shadow:var(--shadow)}
+.bottom-dock a{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 2px;border:2px solid transparent;border-radius:18px;text-decoration:none;font:700 .66rem/1.2 var(--mono);letter-spacing:.02em;text-transform:uppercase;transition:background .15s,transform .15s}
+.bottom-dock i{font-style:normal;font-size:1.15rem;line-height:1}
+.bottom-dock a:hover{background:var(--white)}
+.bottom-dock a[aria-current]{background:var(--sun);border-color:var(--ink);box-shadow:2px 2px 0 var(--ink);transform:translateY(-3px)}
+.drawer .nav-link[aria-current]{background:var(--sun)}
+@media (max-width:360px){.bottom-dock a span{font-size:.58rem}}
+
+/* lightbox: foto tunggal */
+.sheet.solo .thumb-strip,.sheet.solo .sheet-arrows{display:none}
+
+@media (max-width:890px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{padding:30px 14px 60px;order:-1}
+  .portrait{width:min(78%,340px)}
+}
+
+/* ===== Galeri: semua kartu seragam (gaya blob kuning) ===== */
+.gallery-card{
+  border:var(--rule); border-radius:36px 36px 36px 110px; background:var(--sun);
+  box-shadow:8px 8px 0 var(--ink); overflow:hidden; position:relative;
+}
+.gallery-card:nth-child(odd){transform:rotate(-.6deg)}
+.gallery-card:nth-child(even){transform:rotate(.6deg)}
+.gallery-card .card-photo{padding:0;aspect-ratio:4/3;background:var(--cream);border-bottom:var(--rule)}
+.gallery-card.is-portrait .card-photo{aspect-ratio:4/5}
+.gallery-card .card-photo img,
+.gallery-card.is-portrait .card-photo img{object-fit:cover;object-position:center 22%}
+.gallery-card .card-photo .zoom{
+  right:14px;bottom:14px;width:42px;height:42px;display:grid;place-items:center;
+  background:var(--sun);border:2.5px solid var(--ink);border-radius:50%;
+  font:700 1.2rem var(--head);box-shadow:3px 3px 0 var(--ink)
+}
+.gallery-card .gallery-label{background:var(--sun);padding:16px 20px 20px 34px;gap:12px}
+.gallery-card .gallery-label strong{font-size:1.15rem;overflow-wrap:anywhere}
+.gallery-card .tag{border:2.5px solid var(--ink);padding:3px 10px}
+
+/* ===== Peta domisili ===== */
+.map-panel .map-frame{
+  position:relative;margin-top:16px;border:var(--rule);border-radius:24px 24px 24px 60px;
+  background:var(--sun);box-shadow:6px 6px 0 var(--ink);overflow:hidden;
+}
+.map-chips{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px;border-bottom:var(--rule)}
+.map-chip{background:var(--white);border:2.5px solid var(--ink);border-radius:999px;padding:3px 10px;font:700 .68rem var(--mono);letter-spacing:.04em}
+.map-chip.alt{background:var(--mint)}
+.map-panel .map-frame iframe{display:block;width:100%;height:320px;margin:0;border:0;filter:saturate(1.1) contrast(1.02)}
+@media (max-width:480px){.map-panel .map-frame iframe{height:280px}.gallery-card{border-radius:30px 30px 30px 84px}}
+
+/* ===== Apresiasi (tanpa foto, terpusat) ===== */
+.appreciation-card{display:block;max-width:860px;text-align:center}
+.appreciation-copy{justify-items:center}
+.appreciation-copy h2{max-width:20ch;margin-inline:auto}
+.appreciation-copy p{max-width:62ch;margin:20px auto 22px;line-height:1.75}
+.appreciation-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:0;padding:0}
+.appreciation-pills li{background:var(--white);border:var(--rule);border-radius:999px;padding:7px 16px;font:700 .8rem var(--mono);letter-spacing:.04em;box-shadow:3px 3px 0 var(--ink)}
+.appreciation-pills li:nth-child(2){background:var(--sun)}
+.appreciation-pills li:nth-child(3){background:var(--mint)}
